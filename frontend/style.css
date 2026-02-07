@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  max-width: 900px;
+  margin: 24px auto;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 280px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+}
+
+button {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+#log {
+  white-space: pre-wrap;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 10px;
+}
