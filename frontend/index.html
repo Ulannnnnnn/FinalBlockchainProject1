@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Crowdfunding DApp</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h2>Crowdfunding (Testnet)</h2>
+
+    <div class="card">
+      <button id="connectBtn">Connect MetaMask</button>
+      <div>Address: <span id="addr">-</span></div>
+      <div>Network: <span id="net">-</span></div>
+      <div>ETH balance: <span id="ethBal">-</span></div>
+      <div>Reward token balance: <span id="tokBal">-</span></div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h3>Create campaign</h3>
+        <input id="title" placeholder="Title" />
+        <input id="goal" placeholder="Goal (ETH)" />
+        <input id="duration" placeholder="Duration (seconds)" />
+        <button id="createBtn">Create</button>
+      </div>
+
+      <div class="card">
+        <h3>Contribute</h3>
+        <input id="cid" placeholder="Campaign ID" />
+        <input id="amount" placeholder="Amount (ETH)" />
+        <button id="contribBtn">Contribute</button>
+      </div>
+
+      <div class="card">
+        <h3>Campaign info</h3>
+        <input id="infoId" placeholder="Campaign ID" />
+        <button id="infoBtn">Load</button>
+        <div id="infoBox"></div>
+      </div>
+
+      <div class="card">
+        <h3>Finalize / Refund</h3>
+        <input id="finId" placeholder="Campaign ID" />
+        <button id="finalizeBtn">Finalize</button>
+        <button id="refundBtn">Refund</button>
+      </div>
+    </div>
+
+    <h3>Log</h3>
+    <div id="log"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+    <script src="ethers.js"></script>
+  </body>
+</html>
